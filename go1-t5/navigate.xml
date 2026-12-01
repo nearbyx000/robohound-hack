@@ -1,0 +1,16 @@
+<root main_tree_to_execute="Navigate">
+  <BehaviorTree ID="Navigate">
+    <PipelineSequence>
+      <RateController hz="1.5">
+        <Fallback>
+          <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+          <ComputePathToPose goal="{goal}" path="{path}" planner_id="Smac2D"/>
+        </Fallback>
+      </RateController>
+      <Fallback>
+        <FollowPath path="{path}" controller_id="FollowPath" goal_checker_id="goal_checker"/>
+        <FollowPath path="{path}" controller_id="AvoidObstacle" goal_checker_id="goal_checker"/>
+      </Fallback>
+    </PipelineSequence>
+  </BehaviorTree>
+</root>

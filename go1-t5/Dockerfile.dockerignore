@@ -1,0 +1,14 @@
+*
+!go1-t4/
+!go1-t4/node.py
+!go1-t4/odometry.py
+!go1-t5/
+!go1-t5/aruco_node.py
+!go1-t5/entrypoint.sh
+!go1-t5/explore.xml
+!go1-t5/explorer.py
+!go1-t5/grid.py
+!go1-t5/launch.py
+!go1-t5/nav2.yaml
+!go1-t5/navigate.xml
+!go1-t5/unsupported.xml
